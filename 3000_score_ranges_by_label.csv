@@ -1,0 +1,4 @@
+Stress_Level,min,max,count
+High,21,33,326
+Low,-9,10,1243
+Medium,11,20,1431

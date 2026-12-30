@@ -1,0 +1,4 @@
+Dataset,Rows,Columns_original,Target,Target_missing,Features_after_drop,Dropped_columns,Target_classes
+300_data,300,31,Current_stress_level,0,27,Q_Number; Impact_of_stress_on_academic_performance; Skipped_class_due_to_poor_sleep_or_stress,5
+1100_data,1100,21,stress_level,0,20,None,3
+3000_data,3000,19,Stress_Level,0,16,Timestamp; Stress_Score,3

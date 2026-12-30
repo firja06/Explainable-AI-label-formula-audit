@@ -1,0 +1,2 @@
+Formula_R2,Formula_mismatches,Formula_n,Target_threshold_mismatches,Target_n,Physical_Exercise_categories,Timestamp_min_seconds,Timestamp_max_seconds,Timestamp_mean_seconds,Timestamp_sd_seconds
+1.0,0,3000,0,3000,"{""No"": 1551, ""Yes"": 1449}",2188.0,2189.0,2188.779926642214,0.4143649681601007

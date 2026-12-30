@@ -1,0 +1,89 @@
+{
+  "formula_string": "Stress_Score = Exam_Frequency + Assignment_Load + Social_Media_Use + Screen_Time + Anxiety_Level - Sleep_Hours - Family_Support - 2 * I(Physical_Exercise == \"Yes\")",
+  "formula_r2": 1.0,
+  "formula_mismatch_count": 0,
+  "formula_n": 3000,
+  "physical_exercise_categories": {
+    "No": 1551,
+    "Yes": 1449
+  },
+  "target_thresholds": "Low <= 10; Medium 11-20; High >= 21",
+  "target_label_mismatch_count": 0,
+  "target_n": 3000,
+  "class_counts": {
+    "Medium": 1431,
+    "Low": 1243,
+    "High": 326
+  },
+  "score_ranges_by_label": [
+    {
+      "Stress_Level": "High",
+      "min": 21,
+      "max": 33,
+      "count": 326
+    },
+    {
+      "Stress_Level": "Low",
+      "min": -9,
+      "max": 10,
+      "count": 1243
+    },
+    {
+      "Stress_Level": "Medium",
+      "min": 11,
+      "max": 20,
+      "count": 1431
+    }
+  ],
+  "timestamp_stats": {
+    "Timestamp_parseable": 3000,
+    "Timestamp_unique": 3000,
+    "Intervals": 2999,
+    "Interval_min_sec": 2188.0,
+    "Interval_max_sec": 2189.0,
+    "Interval_mean_sec": 2188.779926642214,
+    "Interval_sd_sec_sample": 0.4143649681601007,
+    "Interval_value_counts": {
+      "2188.0": 660,
+      "2189.0": 2339
+    }
+  },
+  "all_predictor_features_16": [
+    "Age",
+    "Gender",
+    "Study_Hours",
+    "Class_Attendance",
+    "Tuition",
+    "Exam_Frequency",
+    "Assignment_Load",
+    "Sleep_Hours",
+    "Physical_Exercise",
+    "Social_Media_Use",
+    "Screen_Time",
+    "Family_Income_Level",
+    "Peer_Pressure",
+    "Family_Support",
+    "Anxiety_Level",
+    "University_Type"
+  ],
+  "formula_features_8": [
+    "Exam_Frequency",
+    "Assignment_Load",
+    "Social_Media_Use",
+    "Screen_Time",
+    "Anxiety_Level",
+    "Sleep_Hours",
+    "Family_Support",
+    "Physical_Exercise"
+  ],
+  "nonformula_features_8": [
+    "Age",
+    "Gender",
+    "Study_Hours",
+    "Class_Attendance",
+    "Tuition",
+    "Family_Income_Level",
+    "Peer_Pressure",
+    "University_Type"
+  ]
+}
