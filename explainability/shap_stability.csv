@@ -1,0 +1,11 @@
+﻿dataset,seed,top8,formula_overlap,seconds,scale
+1100,42,"blood_pressure, academic_performance, self_esteem, sleep_quality, basic_needs, teacher_student_relationship, social_support, headache",,22.274002920000385,probability scale
+1100,43,"blood_pressure, academic_performance, self_esteem, sleep_quality, basic_needs, teacher_student_relationship, headache, depression",,20.842871152000043,probability scale
+1100,44,"blood_pressure, academic_performance, self_esteem, sleep_quality, basic_needs, teacher_student_relationship, headache, social_support",,21.71551585899988,probability scale
+1100,45,"blood_pressure, academic_performance, self_esteem, sleep_quality, basic_needs, teacher_student_relationship, social_support, headache",,28.730783856000016,probability scale
+1100,46,"blood_pressure, academic_performance, sleep_quality, self_esteem, basic_needs, teacher_student_relationship, social_support, headache",,23.113140374000068,probability scale
+3000,42,"Screen_Time, Assignment_Load, Family_Support, Anxiety_Level, Social_Media_Use, Exam_Frequency, Sleep_Hours, Physical_Exercise",8.0,29.352980775000105,probability scale
+3000,43,"Screen_Time, Assignment_Load, Family_Support, Anxiety_Level, Social_Media_Use, Exam_Frequency, Sleep_Hours, Physical_Exercise",8.0,28.662049711000236,probability scale
+3000,44,"Screen_Time, Assignment_Load, Family_Support, Anxiety_Level, Social_Media_Use, Exam_Frequency, Sleep_Hours, Physical_Exercise",8.0,32.20853471500004,probability scale
+3000,45,"Screen_Time, Assignment_Load, Family_Support, Anxiety_Level, Social_Media_Use, Exam_Frequency, Sleep_Hours, Physical_Exercise",8.0,30.02575486099977,probability scale
+3000,46,"Screen_Time, Assignment_Load, Family_Support, Anxiety_Level, Social_Media_Use, Exam_Frequency, Sleep_Hours, Physical_Exercise",8.0,29.870244888999878,probability scale

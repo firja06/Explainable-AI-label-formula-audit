@@ -1,0 +1,53 @@
+﻿dataset,model,feature,pfi,pfi_sd,n_repeats,scale
+1100,Tuned Stacking,anxiety_level,0.011405072659807121,0.006285700994103416,30,Macro-F1 drop
+1100,Tuned Stacking,blood_pressure,0.009936469705813725,0.00930714022268941,30,Macro-F1 drop
+1100,Tuned Stacking,headache,0.008042513061091128,0.005699148085779266,30,Macro-F1 drop
+1100,Tuned Stacking,study_load,0.00790815990905023,0.004997609245179898,30,Macro-F1 drop
+1100,Tuned Stacking,basic_needs,0.007109508986371249,0.006457321283012299,30,Macro-F1 drop
+1100,Tuned Stacking,social_support,0.006479560705985639,0.00660403971446368,30,Macro-F1 drop
+1100,Tuned Stacking,future_career_concerns,0.005541927412054637,0.005468698080393463,30,Macro-F1 drop
+1100,Tuned Stacking,safety,0.005162965906393428,0.0048323037340031036,30,Macro-F1 drop
+1100,Tuned Stacking,teacher_student_relationship,0.005083520656232954,0.005838863709893591,30,Macro-F1 drop
+1100,Tuned Stacking,self_esteem,0.004792404449385287,0.006459647312040371,30,Macro-F1 drop
+1100,Tuned Stacking,peer_pressure,0.004654905518396572,0.005314288345628083,30,Macro-F1 drop
+1100,Tuned Stacking,noise_level,0.004571943158861991,0.003665900029787898,30,Macro-F1 drop
+1100,Tuned Stacking,extracurricular_activities,0.004429989476317738,0.004342308718699017,30,Macro-F1 drop
+1100,Tuned Stacking,sleep_quality,0.00434529944116168,0.006414759642202055,30,Macro-F1 drop
+1100,Tuned Stacking,living_conditions,0.004169901641219583,0.0018174242891990816,30,Macro-F1 drop
+1100,Tuned Stacking,depression,0.002566279012744784,0.00509166816471065,30,Macro-F1 drop
+1100,Tuned Stacking,academic_performance,0.002312568403408699,0.007204763656820805,30,Macro-F1 drop
+1100,Tuned Stacking,bullying,0.0019054847475707293,0.003986291280177009,30,Macro-F1 drop
+1100,Tuned Stacking,mental_health_history,0.0017232720698320788,0.0034232771955412544,30,Macro-F1 drop
+1100,Tuned Stacking,breathing_problem,-0.0006699165671709436,0.002563628436596468,30,Macro-F1 drop
+3000,"Logistic Regression (no ROS, C=100.0)",Screen_Time,0.37222747328247807,0.016560227900607682,30,Macro-F1 drop
+3000,"Logistic Regression (no ROS, C=100.0)",Family_Support,0.29615231061253805,0.017087387059043422,30,Macro-F1 drop
+3000,"Logistic Regression (no ROS, C=100.0)",Assignment_Load,0.2866335412697743,0.018570407709384822,30,Macro-F1 drop
+3000,"Logistic Regression (no ROS, C=100.0)",Exam_Frequency,0.2804350336364259,0.013675958474306167,30,Macro-F1 drop
+3000,"Logistic Regression (no ROS, C=100.0)",Social_Media_Use,0.27166752272232636,0.01681239167027649,30,Macro-F1 drop
+3000,"Logistic Regression (no ROS, C=100.0)",Anxiety_Level,0.2594199806882665,0.017114933543543622,30,Macro-F1 drop
+3000,"Logistic Regression (no ROS, C=100.0)",Sleep_Hours,0.1930009868118308,0.01890728460122113,30,Macro-F1 drop
+3000,"Logistic Regression (no ROS, C=100.0)",Physical_Exercise,0.10976872246878948,0.011468616349649087,30,Macro-F1 drop
+3000,"Logistic Regression (no ROS, C=100.0)",Age,0.0,0.0,30,Macro-F1 drop
+3000,"Logistic Regression (no ROS, C=100.0)",Gender,0.0,0.0,30,Macro-F1 drop
+3000,"Logistic Regression (no ROS, C=100.0)",Study_Hours,0.0,0.0,30,Macro-F1 drop
+3000,"Logistic Regression (no ROS, C=100.0)",Class_Attendance,0.0,0.0,30,Macro-F1 drop
+3000,"Logistic Regression (no ROS, C=100.0)",Tuition,0.0,0.0,30,Macro-F1 drop
+3000,"Logistic Regression (no ROS, C=100.0)",Family_Income_Level,0.0,0.0,30,Macro-F1 drop
+3000,"Logistic Regression (no ROS, C=100.0)",Peer_Pressure,0.0,0.0,30,Macro-F1 drop
+3000,"Logistic Regression (no ROS, C=100.0)",University_Type,0.0,0.0,30,Macro-F1 drop
+3000,Tuned Stacking,Screen_Time,0.303975483927936,0.017621800866403955,30,Macro-F1 drop
+3000,Tuned Stacking,Family_Support,0.2242307631403647,0.016388298646908335,30,Macro-F1 drop
+3000,Tuned Stacking,Assignment_Load,0.21120430072318683,0.018478820653248736,30,Macro-F1 drop
+3000,Tuned Stacking,Exam_Frequency,0.20286721344059433,0.015848042621856025,30,Macro-F1 drop
+3000,Tuned Stacking,Social_Media_Use,0.20232288351614383,0.016435019374375026,30,Macro-F1 drop
+3000,Tuned Stacking,Anxiety_Level,0.18842989223596568,0.01934990216950311,30,Macro-F1 drop
+3000,Tuned Stacking,Sleep_Hours,0.10957394121192089,0.015255896034389769,30,Macro-F1 drop
+3000,Tuned Stacking,Physical_Exercise,0.05377206598165923,0.00973339797748966,30,Macro-F1 drop
+3000,Tuned Stacking,Class_Attendance,0.008732299733725158,0.0031894410108567065,30,Macro-F1 drop
+3000,Tuned Stacking,Age,0.00581817027734313,0.00496150629447882,30,Macro-F1 drop
+3000,Tuned Stacking,Study_Hours,0.004474607428128075,0.003462623684740895,30,Macro-F1 drop
+3000,Tuned Stacking,Family_Income_Level,0.003603509095514179,0.0034866750458778786,30,Macro-F1 drop
+3000,Tuned Stacking,Peer_Pressure,0.0017699268729177856,0.004657641080389722,30,Macro-F1 drop
+3000,Tuned Stacking,Gender,0.0014193493815296257,0.002543011583879142,30,Macro-F1 drop
+3000,Tuned Stacking,University_Type,0.0013106741491764643,0.003072330644987993,30,Macro-F1 drop
+3000,Tuned Stacking,Tuition,-0.00034802101850823033,0.002346925092381231,30,Macro-F1 drop

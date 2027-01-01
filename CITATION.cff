@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this research archive if you use the code or results."
+title: "Student Stress Label Audit"
+type: software
+authors:
+  - given-names: "Muhammad"
+    family-names: "Firja"
+  - given-names: "Muhammad Rafta"
+    family-names: "Al Bushiri"
+  - given-names: "Muhammad Naufal"
+    family-names: "Hafiz"
+  - given-names: "Mohammad Nawfal"
+    family-names: "Al Hafizd"
+repository-code: "https://github.com/firja06/Explainable-AI-label-formula-audit"

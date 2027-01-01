@@ -1,0 +1,116 @@
+{
+  "config": {
+    "mode": "FULL",
+    "seed": 42,
+    "iterations": 15,
+    "repeats": 10,
+    "bootstrap": 5000,
+    "pfi": 30,
+    "background": 40,
+    "explained": 80,
+    "nsamples": 300,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "revision": "1.0"
+  },
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "imbalanced-learn": "0.14.2",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.6.0",
+    "catboost": "1.2.10",
+    "shap": "0.51.0",
+    "matplotlib": "3.10.0",
+    "openpyxl": "3.1.5",
+    "pillow": "13.0.0",
+    "threadpoolctl": "3.8.0",
+    "numba": "0.64.0",
+    "llvmlite": "0.46.0",
+    "joblib": "1.6.0",
+    "packaging": "26.4",
+    "ipython": "7.34.0"
+  },
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "inputs": {
+    "300": {
+      "file": "Data_cleaned.csv",
+      "sha256": "9581b919c45e53fb44943f1266d3e6e5153111b3516282abf0c972bb4ecbe3c5",
+      "encoding": "utf-8-sig"
+    },
+    "1100": {
+      "file": "StressLevelDataset (1).csv",
+      "sha256": "14a45e92708b0c063ad4ab04563aa8fd4e3fc27157fd282e1c0658dc5161faed",
+      "encoding": "utf-8"
+    },
+    "3000": {
+      "file": "raw_google_form_export (1).csv",
+      "sha256": "1fbd7cd7b6866de4018f0c16a9f098a2135bb09afde629f8bf79aeb39473dfbf",
+      "encoding": "cp1252"
+    }
+  },
+  "threads": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "/usr/local/lib/python3.13/dist-packages/numpy.libs/libscipy_openblas64_-32a4b2a6.so",
+      "version": "0.3.31.188.0",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "libgomp",
+      "filepath": "/usr/local/lib/python3.13/dist-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+      "version": null
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "/usr/local/lib/python3.13/dist-packages/scipy.libs/libscipy_openblas-b75cc656.so",
+      "version": "0.3.29.dev",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libopenblas",
+      "filepath": "/usr/local/lib/python3.13/dist-packages/opencv_python_headless.libs/libopenblasp-r0-59ffcd50.3.15.so",
+      "version": "0.3.15",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "libgomp",
+      "filepath": "/usr/local/lib/python3.13/dist-packages/xgboost.libs/libgomp-e985bcbb.so.1.0.0",
+      "version": null
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "libgomp",
+      "filepath": "/usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0",
+      "version": null
+    }
+  ]
+}

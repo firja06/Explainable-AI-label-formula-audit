@@ -1,0 +1,4 @@
+﻿Stress_Level,min,max
+Low,-8,10
+Medium,11,20
+High,21,33

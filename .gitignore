@@ -1,0 +1,16 @@
+Data_cleaned*.csv
+StressLevelDataset*.csv
+raw_google_form_export*.csv
+holdout_predictions.csv
+3000_catboost_vs_stacking_disagreements.csv
+JAIC_runs/
+JAIC_checkpoints/
+checkpoints/
+*.zip
+*.docx
+.env*
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store
+Thumbs.db

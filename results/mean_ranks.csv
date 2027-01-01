@@ -1,0 +1,67 @@
+﻿dataset,metric,model,mean_rank
+300,Macro_F1,Majority Dummy,10.98
+300,Macro_F1,"Logistic Regression (no ROS, C=1.0)",4.58
+300,Macro_F1,"Logistic Regression (with ROS, C=1.0)",5.62
+300,Macro_F1,"Logistic Regression (no ROS, C=100.0)",5.78
+300,Macro_F1,Random Forest,5.9
+300,Macro_F1,Extra Trees,6.8
+300,Macro_F1,XGBoost,5.16
+300,Macro_F1,LightGBM,4.14
+300,Macro_F1,CatBoost,5.72
+300,Macro_F1,Soft Voting,4.26
+300,Macro_F1,Stacking Ensemble,7.06
+300,Balanced_Accuracy,Majority Dummy,9.28
+300,Balanced_Accuracy,"Logistic Regression (no ROS, C=1.0)",4.87
+300,Balanced_Accuracy,"Logistic Regression (with ROS, C=1.0)",5.79
+300,Balanced_Accuracy,"Logistic Regression (no ROS, C=100.0)",5.8
+300,Balanced_Accuracy,Random Forest,6.09
+300,Balanced_Accuracy,Extra Trees,6.89
+300,Balanced_Accuracy,XGBoost,5.47
+300,Balanced_Accuracy,LightGBM,4.2
+300,Balanced_Accuracy,CatBoost,6.22
+300,Balanced_Accuracy,Soft Voting,4.49
+300,Balanced_Accuracy,Stacking Ensemble,6.9
+1100,Macro_F1,Majority Dummy,11.0
+1100,Macro_F1,"Logistic Regression (no ROS, C=1.0)",4.53
+1100,Macro_F1,"Logistic Regression (with ROS, C=1.0)",4.81
+1100,Macro_F1,"Logistic Regression (no ROS, C=100.0)",4.52
+1100,Macro_F1,Random Forest,7.24
+1100,Macro_F1,Extra Trees,7.26
+1100,Macro_F1,XGBoost,5.15
+1100,Macro_F1,LightGBM,3.64
+1100,Macro_F1,CatBoost,6.57
+1100,Macro_F1,Soft Voting,4.95
+1100,Macro_F1,Stacking Ensemble,6.33
+1100,Balanced_Accuracy,Majority Dummy,11.0
+1100,Balanced_Accuracy,"Logistic Regression (no ROS, C=1.0)",4.87
+1100,Balanced_Accuracy,"Logistic Regression (with ROS, C=1.0)",5.03
+1100,Balanced_Accuracy,"Logistic Regression (no ROS, C=100.0)",4.49
+1100,Balanced_Accuracy,Random Forest,7.1
+1100,Balanced_Accuracy,Extra Trees,7.04
+1100,Balanced_Accuracy,XGBoost,5.38
+1100,Balanced_Accuracy,LightGBM,3.79
+1100,Balanced_Accuracy,CatBoost,6.17
+1100,Balanced_Accuracy,Soft Voting,4.87
+1100,Balanced_Accuracy,Stacking Ensemble,6.26
+3000,Macro_F1,Majority Dummy,11.0
+3000,Macro_F1,"Logistic Regression (no ROS, C=1.0)",1.99
+3000,Macro_F1,"Logistic Regression (with ROS, C=1.0)",2.93
+3000,Macro_F1,"Logistic Regression (no ROS, C=100.0)",1.08
+3000,Macro_F1,Random Forest,8.54
+3000,Macro_F1,Extra Trees,9.92
+3000,Macro_F1,XGBoost,8.06
+3000,Macro_F1,LightGBM,7.42
+3000,Macro_F1,CatBoost,4.82
+3000,Macro_F1,Soft Voting,4.7
+3000,Macro_F1,Stacking Ensemble,5.54
+3000,Balanced_Accuracy,Majority Dummy,11.0
+3000,Balanced_Accuracy,"Logistic Regression (no ROS, C=1.0)",2.43
+3000,Balanced_Accuracy,"Logistic Regression (with ROS, C=1.0)",2.49
+3000,Balanced_Accuracy,"Logistic Regression (no ROS, C=100.0)",1.08
+3000,Balanced_Accuracy,Random Forest,8.98
+3000,Balanced_Accuracy,Extra Trees,10.0
+3000,Balanced_Accuracy,XGBoost,7.36
+3000,Balanced_Accuracy,LightGBM,7.6
+3000,Balanced_Accuracy,CatBoost,4.68
+3000,Balanced_Accuracy,Soft Voting,6.0
+3000,Balanced_Accuracy,Stacking Ensemble,4.38

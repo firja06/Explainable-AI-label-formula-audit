@@ -1,0 +1,17 @@
+﻿feature,mean_abs_sum,sum_mean_abs,scale,background,explained,formula
+Screen_Time,12.802984529129088,12.802984529129088,log-odds scale (multiclass logits),200,600,True
+Assignment_Load,10.475490486537256,10.475490486537256,log-odds scale (multiclass logits),200,600,True
+Family_Support,10.112831130130253,10.112831130130253,log-odds scale (multiclass logits),200,600,True
+Anxiety_Level,9.967873265586292,9.967873265586292,log-odds scale (multiclass logits),200,600,True
+Exam_Frequency,9.492983764218513,9.492983764218513,log-odds scale (multiclass logits),200,600,True
+Social_Media_Use,8.751207293052225,8.751207293052225,log-odds scale (multiclass logits),200,600,True
+Sleep_Hours,6.952929876449673,6.952929876449673,log-odds scale (multiclass logits),200,600,True
+Physical_Exercise,4.585195326820323,5.3792833512908995,log-odds scale (multiclass logits),200,600,True
+University_Type,0.09762688648076634,2.6224263688522043,log-odds scale (multiclass logits),200,600,False
+Tuition,0.05044227397269512,2.9409333522139494,log-odds scale (multiclass logits),200,600,False
+Family_Income_Level,0.04698449441778542,2.5351385922352176,log-odds scale (multiclass logits),200,600,False
+Class_Attendance,0.04512440727965622,0.04512440727965622,log-odds scale (multiclass logits),200,600,False
+Age,0.02932186922837213,0.02932186922837213,log-odds scale (multiclass logits),200,600,False
+Peer_Pressure,0.028961896408583827,0.028961896408583827,log-odds scale (multiclass logits),200,600,False
+Study_Hours,0.025646609777375064,0.025646609777375064,log-odds scale (multiclass logits),200,600,False
+Gender,0.016571026309774552,2.957485338919879,log-odds scale (multiclass logits),200,600,False

@@ -1,0 +1,20 @@
+﻿term,estimated,integer
+intercept,-8.526512829121202e-14,0
+Gender_Male,-2.249831846854909e-16,0
+Tuition_Yes,4.884981308350689e-15,0
+Family_Income_Level_Low,1.6091805690784416e-15,0
+Family_Income_Level_Medium,3.5518477310126678e-15,0
+University_Type_Private University,-4.80221855172497e-15,0
+University_Type_Public University,2.3281583525596914e-15,0
+Age,1.0907357550755303e-15,0
+Study_Hours,8.098004884599666e-17,0
+Class_Attendance,7.035172162090616e-16,0
+Exam_Frequency,0.9999999999999998,1
+Assignment_Load,0.9999999999999991,1
+Sleep_Hours,-0.999999999999999,-1
+Physical_Exercise,-2.0000000000000004,-2
+Social_Media_Use,1.0000000000000016,1
+Screen_Time,0.9999999999999987,1
+Peer_Pressure,4.1452296217142537e-16,0
+Family_Support,-0.9999999999999991,-1
+Anxiety_Level,1.0000000000000009,1

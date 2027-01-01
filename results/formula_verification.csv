@@ -1,0 +1,4 @@
+﻿partition,n,R2,MAE,RMSE,score_mismatch,label_mismatch,low_max,medium_max,ols_max_abs_error
+train,2400,1.0,0.0,0.0,0,0,10,20,3.907985046680551e-14
+holdout,600,1.0,0.0,0.0,0,0,10,20,4.263256414560601e-14
+all,3000,1.0,0.0,0.0,0,0,10,20,4.263256414560601e-14

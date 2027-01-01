@@ -1,0 +1,517 @@
+﻿dataset,model,actual,prediction,count
+300,Majority Dummy,1,1,21
+300,Majority Dummy,1,2,0
+300,Majority Dummy,1,3,0
+300,Majority Dummy,1,4,0
+300,Majority Dummy,1,5,0
+300,Majority Dummy,2,1,9
+300,Majority Dummy,2,2,0
+300,Majority Dummy,2,3,0
+300,Majority Dummy,2,4,0
+300,Majority Dummy,2,5,0
+300,Majority Dummy,3,1,14
+300,Majority Dummy,3,2,0
+300,Majority Dummy,3,3,0
+300,Majority Dummy,3,4,0
+300,Majority Dummy,3,5,0
+300,Majority Dummy,4,1,8
+300,Majority Dummy,4,2,0
+300,Majority Dummy,4,3,0
+300,Majority Dummy,4,4,0
+300,Majority Dummy,4,5,0
+300,Majority Dummy,5,1,8
+300,Majority Dummy,5,2,0
+300,Majority Dummy,5,3,0
+300,Majority Dummy,5,4,0
+300,Majority Dummy,5,5,0
+300,"Logistic Regression (no ROS, C=1.0)",1,1,4
+300,"Logistic Regression (no ROS, C=1.0)",1,2,4
+300,"Logistic Regression (no ROS, C=1.0)",1,3,5
+300,"Logistic Regression (no ROS, C=1.0)",1,4,2
+300,"Logistic Regression (no ROS, C=1.0)",1,5,6
+300,"Logistic Regression (no ROS, C=1.0)",2,1,5
+300,"Logistic Regression (no ROS, C=1.0)",2,2,1
+300,"Logistic Regression (no ROS, C=1.0)",2,3,2
+300,"Logistic Regression (no ROS, C=1.0)",2,4,0
+300,"Logistic Regression (no ROS, C=1.0)",2,5,1
+300,"Logistic Regression (no ROS, C=1.0)",3,1,3
+300,"Logistic Regression (no ROS, C=1.0)",3,2,4
+300,"Logistic Regression (no ROS, C=1.0)",3,3,5
+300,"Logistic Regression (no ROS, C=1.0)",3,4,1
+300,"Logistic Regression (no ROS, C=1.0)",3,5,1
+300,"Logistic Regression (no ROS, C=1.0)",4,1,2
+300,"Logistic Regression (no ROS, C=1.0)",4,2,1
+300,"Logistic Regression (no ROS, C=1.0)",4,3,1
+300,"Logistic Regression (no ROS, C=1.0)",4,4,1
+300,"Logistic Regression (no ROS, C=1.0)",4,5,3
+300,"Logistic Regression (no ROS, C=1.0)",5,1,2
+300,"Logistic Regression (no ROS, C=1.0)",5,2,1
+300,"Logistic Regression (no ROS, C=1.0)",5,3,2
+300,"Logistic Regression (no ROS, C=1.0)",5,4,1
+300,"Logistic Regression (no ROS, C=1.0)",5,5,2
+300,"Logistic Regression (with ROS, C=1.0)",1,1,0
+300,"Logistic Regression (with ROS, C=1.0)",1,2,7
+300,"Logistic Regression (with ROS, C=1.0)",1,3,5
+300,"Logistic Regression (with ROS, C=1.0)",1,4,3
+300,"Logistic Regression (with ROS, C=1.0)",1,5,6
+300,"Logistic Regression (with ROS, C=1.0)",2,1,3
+300,"Logistic Regression (with ROS, C=1.0)",2,2,2
+300,"Logistic Regression (with ROS, C=1.0)",2,3,2
+300,"Logistic Regression (with ROS, C=1.0)",2,4,1
+300,"Logistic Regression (with ROS, C=1.0)",2,5,1
+300,"Logistic Regression (with ROS, C=1.0)",3,1,1
+300,"Logistic Regression (with ROS, C=1.0)",3,2,6
+300,"Logistic Regression (with ROS, C=1.0)",3,3,4
+300,"Logistic Regression (with ROS, C=1.0)",3,4,1
+300,"Logistic Regression (with ROS, C=1.0)",3,5,2
+300,"Logistic Regression (with ROS, C=1.0)",4,1,1
+300,"Logistic Regression (with ROS, C=1.0)",4,2,1
+300,"Logistic Regression (with ROS, C=1.0)",4,3,1
+300,"Logistic Regression (with ROS, C=1.0)",4,4,1
+300,"Logistic Regression (with ROS, C=1.0)",4,5,4
+300,"Logistic Regression (with ROS, C=1.0)",5,1,1
+300,"Logistic Regression (with ROS, C=1.0)",5,2,2
+300,"Logistic Regression (with ROS, C=1.0)",5,3,2
+300,"Logistic Regression (with ROS, C=1.0)",5,4,1
+300,"Logistic Regression (with ROS, C=1.0)",5,5,2
+300,"Logistic Regression (no ROS, C=100.0)",1,1,0
+300,"Logistic Regression (no ROS, C=100.0)",1,2,6
+300,"Logistic Regression (no ROS, C=100.0)",1,3,4
+300,"Logistic Regression (no ROS, C=100.0)",1,4,4
+300,"Logistic Regression (no ROS, C=100.0)",1,5,7
+300,"Logistic Regression (no ROS, C=100.0)",2,1,4
+300,"Logistic Regression (no ROS, C=100.0)",2,2,1
+300,"Logistic Regression (no ROS, C=100.0)",2,3,3
+300,"Logistic Regression (no ROS, C=100.0)",2,4,0
+300,"Logistic Regression (no ROS, C=100.0)",2,5,1
+300,"Logistic Regression (no ROS, C=100.0)",3,1,3
+300,"Logistic Regression (no ROS, C=100.0)",3,2,4
+300,"Logistic Regression (no ROS, C=100.0)",3,3,3
+300,"Logistic Regression (no ROS, C=100.0)",3,4,1
+300,"Logistic Regression (no ROS, C=100.0)",3,5,3
+300,"Logistic Regression (no ROS, C=100.0)",4,1,1
+300,"Logistic Regression (no ROS, C=100.0)",4,2,2
+300,"Logistic Regression (no ROS, C=100.0)",4,3,2
+300,"Logistic Regression (no ROS, C=100.0)",4,4,1
+300,"Logistic Regression (no ROS, C=100.0)",4,5,2
+300,"Logistic Regression (no ROS, C=100.0)",5,1,2
+300,"Logistic Regression (no ROS, C=100.0)",5,2,1
+300,"Logistic Regression (no ROS, C=100.0)",5,3,3
+300,"Logistic Regression (no ROS, C=100.0)",5,4,2
+300,"Logistic Regression (no ROS, C=100.0)",5,5,0
+300,Random Forest,1,1,6
+300,Random Forest,1,2,3
+300,Random Forest,1,3,7
+300,Random Forest,1,4,3
+300,Random Forest,1,5,2
+300,Random Forest,2,1,3
+300,Random Forest,2,2,2
+300,Random Forest,2,3,1
+300,Random Forest,2,4,1
+300,Random Forest,2,5,2
+300,Random Forest,3,1,8
+300,Random Forest,3,2,1
+300,Random Forest,3,3,3
+300,Random Forest,3,4,1
+300,Random Forest,3,5,1
+300,Random Forest,4,1,3
+300,Random Forest,4,2,0
+300,Random Forest,4,3,1
+300,Random Forest,4,4,2
+300,Random Forest,4,5,2
+300,Random Forest,5,1,2
+300,Random Forest,5,2,2
+300,Random Forest,5,3,2
+300,Random Forest,5,4,1
+300,Random Forest,5,5,1
+300,Extra Trees,1,1,13
+300,Extra Trees,1,2,1
+300,Extra Trees,1,3,4
+300,Extra Trees,1,4,1
+300,Extra Trees,1,5,2
+300,Extra Trees,2,1,4
+300,Extra Trees,2,2,2
+300,Extra Trees,2,3,1
+300,Extra Trees,2,4,0
+300,Extra Trees,2,5,2
+300,Extra Trees,3,1,6
+300,Extra Trees,3,2,2
+300,Extra Trees,3,3,4
+300,Extra Trees,3,4,1
+300,Extra Trees,3,5,1
+300,Extra Trees,4,1,3
+300,Extra Trees,4,2,0
+300,Extra Trees,4,3,1
+300,Extra Trees,4,4,1
+300,Extra Trees,4,5,3
+300,Extra Trees,5,1,3
+300,Extra Trees,5,2,1
+300,Extra Trees,5,3,2
+300,Extra Trees,5,4,1
+300,Extra Trees,5,5,1
+300,XGBoost,1,1,6
+300,XGBoost,1,2,3
+300,XGBoost,1,3,4
+300,XGBoost,1,4,5
+300,XGBoost,1,5,3
+300,XGBoost,2,1,4
+300,XGBoost,2,2,2
+300,XGBoost,2,3,1
+300,XGBoost,2,4,0
+300,XGBoost,2,5,2
+300,XGBoost,3,1,6
+300,XGBoost,3,2,2
+300,XGBoost,3,3,2
+300,XGBoost,3,4,1
+300,XGBoost,3,5,3
+300,XGBoost,4,1,2
+300,XGBoost,4,2,1
+300,XGBoost,4,3,2
+300,XGBoost,4,4,2
+300,XGBoost,4,5,1
+300,XGBoost,5,1,2
+300,XGBoost,5,2,0
+300,XGBoost,5,3,3
+300,XGBoost,5,4,1
+300,XGBoost,5,5,2
+300,LightGBM,1,1,8
+300,LightGBM,1,2,0
+300,LightGBM,1,3,4
+300,LightGBM,1,4,6
+300,LightGBM,1,5,3
+300,LightGBM,2,1,5
+300,LightGBM,2,2,1
+300,LightGBM,2,3,1
+300,LightGBM,2,4,0
+300,LightGBM,2,5,2
+300,LightGBM,3,1,6
+300,LightGBM,3,2,0
+300,LightGBM,3,3,5
+300,LightGBM,3,4,1
+300,LightGBM,3,5,2
+300,LightGBM,4,1,1
+300,LightGBM,4,2,2
+300,LightGBM,4,3,3
+300,LightGBM,4,4,1
+300,LightGBM,4,5,1
+300,LightGBM,5,1,1
+300,LightGBM,5,2,1
+300,LightGBM,5,3,2
+300,LightGBM,5,4,1
+300,LightGBM,5,5,3
+300,CatBoost,1,1,9
+300,CatBoost,1,2,2
+300,CatBoost,1,3,6
+300,CatBoost,1,4,2
+300,CatBoost,1,5,2
+300,CatBoost,2,1,4
+300,CatBoost,2,2,1
+300,CatBoost,2,3,1
+300,CatBoost,2,4,1
+300,CatBoost,2,5,2
+300,CatBoost,3,1,0
+300,CatBoost,3,2,5
+300,CatBoost,3,3,2
+300,CatBoost,3,4,2
+300,CatBoost,3,5,5
+300,CatBoost,4,1,3
+300,CatBoost,4,2,2
+300,CatBoost,4,3,0
+300,CatBoost,4,4,1
+300,CatBoost,4,5,2
+300,CatBoost,5,1,2
+300,CatBoost,5,2,1
+300,CatBoost,5,3,2
+300,CatBoost,5,4,1
+300,CatBoost,5,5,2
+300,Soft Voting,1,1,8
+300,Soft Voting,1,2,0
+300,Soft Voting,1,3,5
+300,Soft Voting,1,4,5
+300,Soft Voting,1,5,3
+300,Soft Voting,2,1,5
+300,Soft Voting,2,2,1
+300,Soft Voting,2,3,1
+300,Soft Voting,2,4,0
+300,Soft Voting,2,5,2
+300,Soft Voting,3,1,5
+300,Soft Voting,3,2,1
+300,Soft Voting,3,3,5
+300,Soft Voting,3,4,1
+300,Soft Voting,3,5,2
+300,Soft Voting,4,1,1
+300,Soft Voting,4,2,2
+300,Soft Voting,4,3,3
+300,Soft Voting,4,4,1
+300,Soft Voting,4,5,1
+300,Soft Voting,5,1,1
+300,Soft Voting,5,2,1
+300,Soft Voting,5,3,2
+300,Soft Voting,5,4,1
+300,Soft Voting,5,5,3
+300,Stacking Ensemble,1,1,4
+300,Stacking Ensemble,1,2,2
+300,Stacking Ensemble,1,3,5
+300,Stacking Ensemble,1,4,4
+300,Stacking Ensemble,1,5,6
+300,Stacking Ensemble,2,1,3
+300,Stacking Ensemble,2,2,3
+300,Stacking Ensemble,2,3,1
+300,Stacking Ensemble,2,4,2
+300,Stacking Ensemble,2,5,0
+300,Stacking Ensemble,3,1,0
+300,Stacking Ensemble,3,2,3
+300,Stacking Ensemble,3,3,5
+300,Stacking Ensemble,3,4,4
+300,Stacking Ensemble,3,5,2
+300,Stacking Ensemble,4,1,1
+300,Stacking Ensemble,4,2,2
+300,Stacking Ensemble,4,3,3
+300,Stacking Ensemble,4,4,1
+300,Stacking Ensemble,4,5,1
+300,Stacking Ensemble,5,1,0
+300,Stacking Ensemble,5,2,2
+300,Stacking Ensemble,5,3,2
+300,Stacking Ensemble,5,4,3
+300,Stacking Ensemble,5,5,1
+300,Tuned Stacking,1,1,5
+300,Tuned Stacking,1,2,4
+300,Tuned Stacking,1,3,4
+300,Tuned Stacking,1,4,4
+300,Tuned Stacking,1,5,4
+300,Tuned Stacking,2,1,3
+300,Tuned Stacking,2,2,3
+300,Tuned Stacking,2,3,1
+300,Tuned Stacking,2,4,2
+300,Tuned Stacking,2,5,0
+300,Tuned Stacking,3,1,2
+300,Tuned Stacking,3,2,3
+300,Tuned Stacking,3,3,3
+300,Tuned Stacking,3,4,4
+300,Tuned Stacking,3,5,2
+300,Tuned Stacking,4,1,2
+300,Tuned Stacking,4,2,2
+300,Tuned Stacking,4,3,1
+300,Tuned Stacking,4,4,2
+300,Tuned Stacking,4,5,1
+300,Tuned Stacking,5,1,1
+300,Tuned Stacking,5,2,2
+300,Tuned Stacking,5,3,2
+300,Tuned Stacking,5,4,2
+300,Tuned Stacking,5,5,1
+1100,Majority Dummy,0,0,74
+1100,Majority Dummy,0,1,0
+1100,Majority Dummy,0,2,0
+1100,Majority Dummy,1,0,72
+1100,Majority Dummy,1,1,0
+1100,Majority Dummy,1,2,0
+1100,Majority Dummy,2,0,74
+1100,Majority Dummy,2,1,0
+1100,Majority Dummy,2,2,0
+1100,"Logistic Regression (no ROS, C=1.0)",0,0,63
+1100,"Logistic Regression (no ROS, C=1.0)",0,1,5
+1100,"Logistic Regression (no ROS, C=1.0)",0,2,6
+1100,"Logistic Regression (no ROS, C=1.0)",1,0,3
+1100,"Logistic Regression (no ROS, C=1.0)",1,1,66
+1100,"Logistic Regression (no ROS, C=1.0)",1,2,3
+1100,"Logistic Regression (no ROS, C=1.0)",2,0,7
+1100,"Logistic Regression (no ROS, C=1.0)",2,1,2
+1100,"Logistic Regression (no ROS, C=1.0)",2,2,65
+1100,"Logistic Regression (with ROS, C=1.0)",0,0,63
+1100,"Logistic Regression (with ROS, C=1.0)",0,1,5
+1100,"Logistic Regression (with ROS, C=1.0)",0,2,6
+1100,"Logistic Regression (with ROS, C=1.0)",1,0,3
+1100,"Logistic Regression (with ROS, C=1.0)",1,1,66
+1100,"Logistic Regression (with ROS, C=1.0)",1,2,3
+1100,"Logistic Regression (with ROS, C=1.0)",2,0,7
+1100,"Logistic Regression (with ROS, C=1.0)",2,1,2
+1100,"Logistic Regression (with ROS, C=1.0)",2,2,65
+1100,"Logistic Regression (no ROS, C=100.0)",0,0,63
+1100,"Logistic Regression (no ROS, C=100.0)",0,1,6
+1100,"Logistic Regression (no ROS, C=100.0)",0,2,5
+1100,"Logistic Regression (no ROS, C=100.0)",1,0,4
+1100,"Logistic Regression (no ROS, C=100.0)",1,1,66
+1100,"Logistic Regression (no ROS, C=100.0)",1,2,2
+1100,"Logistic Regression (no ROS, C=100.0)",2,0,6
+1100,"Logistic Regression (no ROS, C=100.0)",2,1,4
+1100,"Logistic Regression (no ROS, C=100.0)",2,2,64
+1100,Random Forest,0,0,64
+1100,Random Forest,0,1,3
+1100,Random Forest,0,2,7
+1100,Random Forest,1,0,2
+1100,Random Forest,1,1,66
+1100,Random Forest,1,2,4
+1100,Random Forest,2,0,6
+1100,Random Forest,2,1,3
+1100,Random Forest,2,2,65
+1100,Extra Trees,0,0,63
+1100,Extra Trees,0,1,6
+1100,Extra Trees,0,2,5
+1100,Extra Trees,1,0,3
+1100,Extra Trees,1,1,67
+1100,Extra Trees,1,2,2
+1100,Extra Trees,2,0,4
+1100,Extra Trees,2,1,3
+1100,Extra Trees,2,2,67
+1100,XGBoost,0,0,61
+1100,XGBoost,0,1,7
+1100,XGBoost,0,2,6
+1100,XGBoost,1,0,2
+1100,XGBoost,1,1,66
+1100,XGBoost,1,2,4
+1100,XGBoost,2,0,4
+1100,XGBoost,2,1,6
+1100,XGBoost,2,2,64
+1100,LightGBM,0,0,61
+1100,LightGBM,0,1,7
+1100,LightGBM,0,2,6
+1100,LightGBM,1,0,3
+1100,LightGBM,1,1,67
+1100,LightGBM,1,2,2
+1100,LightGBM,2,0,5
+1100,LightGBM,2,1,4
+1100,LightGBM,2,2,65
+1100,CatBoost,0,0,62
+1100,CatBoost,0,1,6
+1100,CatBoost,0,2,6
+1100,CatBoost,1,0,4
+1100,CatBoost,1,1,66
+1100,CatBoost,1,2,2
+1100,CatBoost,2,0,3
+1100,CatBoost,2,1,4
+1100,CatBoost,2,2,67
+1100,Soft Voting,0,0,61
+1100,Soft Voting,0,1,7
+1100,Soft Voting,0,2,6
+1100,Soft Voting,1,0,3
+1100,Soft Voting,1,1,67
+1100,Soft Voting,1,2,2
+1100,Soft Voting,2,0,5
+1100,Soft Voting,2,1,4
+1100,Soft Voting,2,2,65
+1100,Stacking Ensemble,0,0,62
+1100,Stacking Ensemble,0,1,6
+1100,Stacking Ensemble,0,2,6
+1100,Stacking Ensemble,1,0,4
+1100,Stacking Ensemble,1,1,65
+1100,Stacking Ensemble,1,2,3
+1100,Stacking Ensemble,2,0,3
+1100,Stacking Ensemble,2,1,5
+1100,Stacking Ensemble,2,2,66
+1100,Tuned Stacking,0,0,62
+1100,Tuned Stacking,0,1,7
+1100,Tuned Stacking,0,2,5
+1100,Tuned Stacking,1,0,3
+1100,Tuned Stacking,1,1,67
+1100,Tuned Stacking,1,2,2
+1100,Tuned Stacking,2,0,4
+1100,Tuned Stacking,2,1,5
+1100,Tuned Stacking,2,2,65
+3000,Majority Dummy,Low,Low,0
+3000,Majority Dummy,Low,Medium,249
+3000,Majority Dummy,Low,High,0
+3000,Majority Dummy,Medium,Low,0
+3000,Majority Dummy,Medium,Medium,286
+3000,Majority Dummy,Medium,High,0
+3000,Majority Dummy,High,Low,0
+3000,Majority Dummy,High,Medium,65
+3000,Majority Dummy,High,High,0
+3000,"Logistic Regression (no ROS, C=1.0)",Low,Low,249
+3000,"Logistic Regression (no ROS, C=1.0)",Low,Medium,0
+3000,"Logistic Regression (no ROS, C=1.0)",Low,High,0
+3000,"Logistic Regression (no ROS, C=1.0)",Medium,Low,0
+3000,"Logistic Regression (no ROS, C=1.0)",Medium,Medium,286
+3000,"Logistic Regression (no ROS, C=1.0)",Medium,High,0
+3000,"Logistic Regression (no ROS, C=1.0)",High,Low,0
+3000,"Logistic Regression (no ROS, C=1.0)",High,Medium,2
+3000,"Logistic Regression (no ROS, C=1.0)",High,High,63
+3000,"Logistic Regression (with ROS, C=1.0)",Low,Low,249
+3000,"Logistic Regression (with ROS, C=1.0)",Low,Medium,0
+3000,"Logistic Regression (with ROS, C=1.0)",Low,High,0
+3000,"Logistic Regression (with ROS, C=1.0)",Medium,Low,0
+3000,"Logistic Regression (with ROS, C=1.0)",Medium,Medium,283
+3000,"Logistic Regression (with ROS, C=1.0)",Medium,High,3
+3000,"Logistic Regression (with ROS, C=1.0)",High,Low,0
+3000,"Logistic Regression (with ROS, C=1.0)",High,Medium,0
+3000,"Logistic Regression (with ROS, C=1.0)",High,High,65
+3000,"Logistic Regression (no ROS, C=100.0)",Low,Low,249
+3000,"Logistic Regression (no ROS, C=100.0)",Low,Medium,0
+3000,"Logistic Regression (no ROS, C=100.0)",Low,High,0
+3000,"Logistic Regression (no ROS, C=100.0)",Medium,Low,0
+3000,"Logistic Regression (no ROS, C=100.0)",Medium,Medium,286
+3000,"Logistic Regression (no ROS, C=100.0)",Medium,High,0
+3000,"Logistic Regression (no ROS, C=100.0)",High,Low,0
+3000,"Logistic Regression (no ROS, C=100.0)",High,Medium,0
+3000,"Logistic Regression (no ROS, C=100.0)",High,High,65
+3000,Random Forest,Low,Low,215
+3000,Random Forest,Low,Medium,34
+3000,Random Forest,Low,High,0
+3000,Random Forest,Medium,Low,19
+3000,Random Forest,Medium,Medium,260
+3000,Random Forest,Medium,High,7
+3000,Random Forest,High,Low,0
+3000,Random Forest,High,Medium,29
+3000,Random Forest,High,High,36
+3000,Extra Trees,Low,Low,208
+3000,Extra Trees,Low,Medium,41
+3000,Extra Trees,Low,High,0
+3000,Extra Trees,Medium,Low,20
+3000,Extra Trees,Medium,Medium,261
+3000,Extra Trees,Medium,High,5
+3000,Extra Trees,High,Low,0
+3000,Extra Trees,High,Medium,40
+3000,Extra Trees,High,High,25
+3000,XGBoost,Low,Low,221
+3000,XGBoost,Low,Medium,28
+3000,XGBoost,Low,High,0
+3000,XGBoost,Medium,Low,25
+3000,XGBoost,Medium,Medium,235
+3000,XGBoost,Medium,High,26
+3000,XGBoost,High,Low,0
+3000,XGBoost,High,Medium,13
+3000,XGBoost,High,High,52
+3000,LightGBM,Low,Low,219
+3000,LightGBM,Low,Medium,30
+3000,LightGBM,Low,High,0
+3000,LightGBM,Medium,Low,21
+3000,LightGBM,Medium,Medium,249
+3000,LightGBM,Medium,High,16
+3000,LightGBM,High,Low,0
+3000,LightGBM,High,Medium,16
+3000,LightGBM,High,High,49
+3000,CatBoost,Low,Low,218
+3000,CatBoost,Low,Medium,31
+3000,CatBoost,Low,High,0
+3000,CatBoost,Medium,Low,13
+3000,CatBoost,Medium,Medium,255
+3000,CatBoost,Medium,High,18
+3000,CatBoost,High,Low,0
+3000,CatBoost,High,Medium,5
+3000,CatBoost,High,High,60
+3000,Soft Voting,Low,Low,216
+3000,Soft Voting,Low,Medium,33
+3000,Soft Voting,Low,High,0
+3000,Soft Voting,Medium,Low,15
+3000,Soft Voting,Medium,Medium,262
+3000,Soft Voting,Medium,High,9
+3000,Soft Voting,High,Low,0
+3000,Soft Voting,High,Medium,13
+3000,Soft Voting,High,High,52
+3000,Stacking Ensemble,Low,Low,219
+3000,Stacking Ensemble,Low,Medium,30
+3000,Stacking Ensemble,Low,High,0
+3000,Stacking Ensemble,Medium,Low,15
+3000,Stacking Ensemble,Medium,Medium,253
+3000,Stacking Ensemble,Medium,High,18
+3000,Stacking Ensemble,High,Low,0
+3000,Stacking Ensemble,High,Medium,5
+3000,Stacking Ensemble,High,High,60
+3000,Tuned Stacking,Low,Low,232
+3000,Tuned Stacking,Low,Medium,17
+3000,Tuned Stacking,Low,High,0
+3000,Tuned Stacking,Medium,Low,12
+3000,Tuned Stacking,Medium,Medium,261
+3000,Tuned Stacking,Medium,High,13
+3000,Tuned Stacking,High,Low,0
+3000,Tuned Stacking,High,Medium,4
+3000,Tuned Stacking,High,High,61

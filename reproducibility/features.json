@@ -1,0 +1,105 @@
+{
+  "predictors": {
+    "300": [
+      "Age",
+      "Gender",
+      "Type_of_residence",
+      "Current_CGPA",
+      "Financial_stress_level",
+      "Discipline_Program",
+      "Current_Study_Year",
+      "Depression_level",
+      "Anxiety_level",
+      "Overwhelmed_by_academic_workload",
+      "Used_counseling_services",
+      "Family_history_of_health_issues",
+      "Strength_of_social_support",
+      "Focus_on_academic_tasks",
+      "Average_sleep_duration_per_night",
+      "Bedtime_on_regular_nights",
+      "Sleep_quality",
+      "Difficulty_falling_asleep",
+      "Use_of_electronic_devices_before_bed",
+      "Night_time_caffeine_consumption",
+      "Daytime_sleepiness_during_classes",
+      "Hours_spent_daily_on_academic_activities",
+      "Physical_activity_per_week",
+      "Diet_quality",
+      "Smoking_or_substance_use",
+      "Chronic_illness",
+      "Awareness_of_recommended_sleep"
+    ],
+    "1100": [
+      "anxiety_level",
+      "self_esteem",
+      "mental_health_history",
+      "depression",
+      "headache",
+      "blood_pressure",
+      "sleep_quality",
+      "breathing_problem",
+      "noise_level",
+      "living_conditions",
+      "safety",
+      "basic_needs",
+      "academic_performance",
+      "study_load",
+      "teacher_student_relationship",
+      "future_career_concerns",
+      "social_support",
+      "peer_pressure",
+      "extracurricular_activities",
+      "bullying"
+    ],
+    "3000": [
+      "Age",
+      "Gender",
+      "Study_Hours",
+      "Class_Attendance",
+      "Tuition",
+      "Exam_Frequency",
+      "Assignment_Load",
+      "Sleep_Hours",
+      "Physical_Exercise",
+      "Social_Media_Use",
+      "Screen_Time",
+      "Family_Income_Level",
+      "Peer_Pressure",
+      "Family_Support",
+      "Anxiety_Level",
+      "University_Type"
+    ]
+  },
+  "excluded": {
+    "300": [
+      "Q_Number",
+      "Impact_of_stress_on_academic_performance",
+      "Skipped_class_due_to_poor_sleep_or_stress"
+    ],
+    "1100": [],
+    "3000": [
+      "Timestamp",
+      "Stress_Score"
+    ]
+  },
+  "formula": [
+    "Exam_Frequency",
+    "Assignment_Load",
+    "Sleep_Hours",
+    "Physical_Exercise",
+    "Social_Media_Use",
+    "Screen_Time",
+    "Family_Support",
+    "Anxiety_Level"
+  ],
+  "other": [
+    "Age",
+    "Gender",
+    "Study_Hours",
+    "Class_Attendance",
+    "Tuition",
+    "Family_Income_Level",
+    "Peer_Pressure",
+    "University_Type"
+  ]
+}

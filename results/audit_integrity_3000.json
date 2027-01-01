@@ -1,0 +1,23 @@
+{
+  "timestamp_unique": 3000,
+  "intervals": 2999,
+  "min_seconds": 2188.0,
+  "max_seconds": 2189.0,
+  "n2188": 660,
+  "n2189": 2339,
+  "mean_seconds": 2188.779926642214,
+  "sd_seconds": 0.41436496816010676,
+  "max_linear_deviation": 0.976992330775829,
+  "exercise_header": "9. Physical_Exercise (hours per week) \nExample: 2 ",
+  "exercise_binary": true,
+  "exercise_mismatch": true,
+  "social_gt_screen": 729,
+  "social_pct": 24.3,
+  "hours_gt24": 152,
+  "hours_pct": 5.066666666666666,
+  "score_min": -9,
+  "score_max": 33,
+  "negative_scores": 110,
+  "replacement_bytes": 69,
+  "item17_truncated": true
+}

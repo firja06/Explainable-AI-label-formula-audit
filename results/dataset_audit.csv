@@ -1,0 +1,5 @@
+﻿dataset,rows,columns,features,numeric,target,encoding,sha256,missing,blank_question,duplicates,duplicate_X,infinite,timestamp_unique,intervals,min_seconds,max_seconds,n2188,n2189,mean_seconds,sd_seconds,max_linear_deviation,exercise_header,exercise_binary,exercise_mismatch,social_gt_screen,social_pct,hours_gt24,hours_pct,score_min,score_max,negative_scores,replacement_bytes,item17_truncated
+300,300,31,27,6,Current_stress_level,utf-8-sig,9581b919c45e53fb44943f1266d3e6e5153111b3516282abf0c972bb4ecbe3c5,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,
+1100,1100,21,20,20,stress_level,utf-8,14a45e92708b0c063ad4ab04563aa8fd4e3fc27157fd282e1c0658dc5161faed,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,,
+3000,3000,19,16,11,Stress_Level,cp1252,1fbd7cd7b6866de4018f0c16a9f098a2135bb09afde629f8bf79aeb39473dfbf,0,0,0,0,0,3000.0,2999.0,2188.0,2189.0,660.0,2339.0,2188.779926642214,0.41436496816010676,0.976992330775829,"9. Physical_Exercise (hours per week) 
+Example: 2 ",True,True,729.0,24.3,152.0,5.066666666666666,-9.0,33.0,110.0,69.0,True

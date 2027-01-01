@@ -1,0 +1,81 @@
+﻿model,kind,group,n,errors,rate
+Tuned Stacking,score,-9,1,0,0.0
+Tuned Stacking,score,-5,1,0,0.0
+Tuned Stacking,score,-3,3,0,0.0
+Tuned Stacking,score,-2,6,0,0.0
+Tuned Stacking,score,-1,11,0,0.0
+Tuned Stacking,score,0,4,0,0.0
+Tuned Stacking,score,1,11,0,0.0
+Tuned Stacking,score,2,11,0,0.0
+Tuned Stacking,score,3,18,0,0.0
+Tuned Stacking,score,4,15,0,0.0
+Tuned Stacking,score,5,22,0,0.0
+Tuned Stacking,score,6,26,0,0.0
+Tuned Stacking,score,7,33,0,0.0
+Tuned Stacking,score,8,24,0,0.0
+Tuned Stacking,score,9,19,4,0.21052631578947367
+Tuned Stacking,score,10,44,13,0.29545454545454547
+Tuned Stacking,score,11,35,10,0.2857142857142857
+Tuned Stacking,score,12,40,2,0.05
+Tuned Stacking,score,13,29,0,0.0
+Tuned Stacking,score,14,27,0,0.0
+Tuned Stacking,score,15,33,0,0.0
+Tuned Stacking,score,16,37,0,0.0
+Tuned Stacking,score,17,31,0,0.0
+Tuned Stacking,score,18,14,0,0.0
+Tuned Stacking,score,19,24,5,0.20833333333333334
+Tuned Stacking,score,20,16,8,0.5
+Tuned Stacking,score,21,15,4,0.26666666666666666
+Tuned Stacking,score,22,19,0,0.0
+Tuned Stacking,score,23,12,0,0.0
+Tuned Stacking,score,24,3,0,0.0
+Tuned Stacking,score,25,10,0,0.0
+Tuned Stacking,score,26,1,0,0.0
+Tuned Stacking,score,27,1,0,0.0
+Tuned Stacking,score,28,1,0,0.0
+Tuned Stacking,score,29,1,0,0.0
+Tuned Stacking,score,30,1,0,0.0
+Tuned Stacking,score,31,1,0,0.0
+Tuned Stacking,group,boundary,110,35,0.3181818181818182
+Tuned Stacking,group,other,490,11,0.022448979591836733
+Tuned Stacking,group,all,600,46,0.07666666666666666
+"Logistic Regression (no ROS, C=100.0)",score,-9,1,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,-5,1,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,-3,3,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,-2,6,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,-1,11,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,0,4,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,1,11,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,2,11,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,3,18,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,4,15,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,5,22,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,6,26,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,7,33,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,8,24,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,9,19,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,10,44,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,11,35,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,12,40,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,13,29,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,14,27,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,15,33,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,16,37,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,17,31,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,18,14,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,19,24,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,20,16,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,21,15,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,22,19,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,23,12,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,24,3,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,25,10,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,26,1,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,27,1,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,28,1,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,29,1,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,30,1,0,0.0
+"Logistic Regression (no ROS, C=100.0)",score,31,1,0,0.0
+"Logistic Regression (no ROS, C=100.0)",group,boundary,110,0,0.0
+"Logistic Regression (no ROS, C=100.0)",group,other,490,0,0.0
+"Logistic Regression (no ROS, C=100.0)",group,all,600,0,0.0

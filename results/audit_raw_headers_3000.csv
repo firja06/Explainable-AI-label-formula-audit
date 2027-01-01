@@ -1,0 +1,33 @@
+﻿index0,position,original,hex_bytes,replacement_count,truncated_ef
+0,1,Timestamp,54696d657374616d70,0,False
+1,2,"1. Age
+Example: 23 [Restricted to 19ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",312e204167650a4578616d706c653a203233205b5265737472696374656420746f203139efbfbdefbfbdefbfbdefbfbdefbfbdefbfbdefbfbdefbfbd,8,False
+2,3,"  2. Gender
+Example: Male  ",2020322e2047656e6465720a4578616d706c653a204d616c652020,0,False
+3,4,"3. Study_Hours (per day) 
+Example: 3",332e2053747564795f486f75727320287065722064617929200a4578616d706c653a2033,0,False
+4,5,"4. Class_Attendance (%) 
+Example: 85 ",342e20436c6173735f417474656e64616e636520282529200a4578616d706c653a20383520,0,False
+5,6,"5. Tuition (Private Coaching) 
+Example: Yes",352e2054756974696f6e20285072697661746520436f616368696e6729200a4578616d706c653a20596573,0,False
+6,7,"6. Exam_Frequency (per semester) 
+Example: 4",362e204578616d5f4672657175656e637920287065722073656d657374657229200a4578616d706c653a2034,0,False
+7,8,7. Assignment_Load (1ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½,372e2041737369676e6d656e745f4c6f6164202831efbfbdefbfbdefbfbdefbfbdefbfbdefbfbdefbfbdefbfbdefbfbdefbfbdefbfbdefbfbd,12,False
+8,9,"8. Sleep_Hours (per day) 
+Example: 6",382e20536c6565705f486f75727320287065722064617929200a4578616d706c653a2036,0,False
+9,10,"9. Physical_Exercise (hours per week) 
+Example: 2 ",392e20506879736963616c5f45786572636973652028686f75727320706572207765656b29200a4578616d706c653a203220,0,False
+10,11,"10. Social_Media_Use (hours per day) 
+Example: 3",31302e20536f6369616c5f4d656469615f5573652028686f757273207065722064617929200a4578616d706c653a2033,0,False
+11,12,"11. Screen_Time (hours per day) 
+Example: 6 ",31312e2053637265656e5f54696d652028686f757273207065722064617929200a4578616d706c653a203620,0,False
+12,13,"12. Family_Income_Level 
+Example: Middle",31322e2046616d696c795f496e636f6d655f4c6576656c200a4578616d706c653a204d6964646c65,0,False
+13,14,13. Peer_Pressure (1ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½,31332e20506565725f5072657373757265202831efbfbdefbfbdefbfbdefbfbdefbfbdefbfbdefbfbdefbfbdefbfbdefbfbdefbfbdefbfbd,12,False
+14,15,14. Family_Support (1ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½,31342e2046616d696c795f537570706f7274202831efbfbdefbfbdefbfbdefbfbdefbfbdefbfbdefbfbdefbfbdefbfbdefbfbdefbfbdefbfbd,12,False
+15,16,15. Anxiety_Level (1ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½,31352e20416e78696574795f4c6576656c202831efbfbdefbfbdefbfbdefbfbdefbfbdefbfbdefbfbdefbfbdefbfbdefbfbdefbfbdefbfbd,12,False
+16,17,"16. University_Type 
+Example: Public University",31362e20556e69766572736974795f54797065200a4578616d706c653a205075626c696320556e6976657273697479,0,False
+17,18,17. Stress_Score (1ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï,31372e205374726573735f53636f7265202831efbfbdefbfbdefbfbdefbfbdefbfbdefbfbdefbfbdefbfbdefbfbdefbfbdefbfbdefbfbdefbfbdef,13,True
+18,19,"18. Stress_Level 
+Example: Moderate",31382e205374726573735f4c6576656c200a4578616d706c653a204d6f646572617465,0,False
